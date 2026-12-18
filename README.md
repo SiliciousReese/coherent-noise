@@ -74,10 +74,15 @@ The goal is to reduce easy data joining.
 ## Roadmap
 
 Phase 0: project description, threat model, and data inventory template.
+
 Phase 1: manual fourteen-day dilution experiment and measurement notes.
+
 Phase 2: identifier graph template and baseline comparison tooling.
+
 Phase 3: persona definitions and scheduling rules.
+
 Phase 4: bounded endpoint prototype with strict caps and stop conditions.
+
 Phase 5: public write-up of results, including negative results.
 
 ## Principles
